@@ -1,14 +1,14 @@
 ---
 name: Deployment Dash Intelligence
 weight: 2
-tools: [Kubernetes, YAML, Python, FastAPI, React, TypeScript, Kubescape]
+tools: [Kubernetes, YAML, Python, FastAPI, React, TypeScript, Docker, GitHub Actions, SARIF, Kubescape]
 description: Read-only Kubernetes manifest analysis that explains deployment and container-security risks before release.
 repo: https://github.com/sunkaradp/deployment-dash-intelligence
 demo: https://sunkaradp.github.io/deployment-dash-intelligence/
 image: /assets/images/projects/deployment-dash.webp
 preview_label: MANIFEST REVIEW
 preview: "Kubernetes YAML|Policy checks|Risk findings"
-preview_note: "Deterministic checks · advisory only"
+preview_note: "TypeScript · Docker API build · GitHub Actions · SARIF"
 ---
 Deployment Dash analyzes Kubernetes manifests before release and reports explainable findings with severity, evidence paths and remediation guidance.
 
