@@ -1,5 +1,3 @@
----
-image: /assets/images/projects/k8s-platform-intelligence.webp
 image: /assets/images/projects/k8s-platform-intelligence.webp
 name: Kubernetes Platform Intelligence
 weight: 4
