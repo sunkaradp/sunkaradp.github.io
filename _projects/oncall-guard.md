@@ -1,6 +1,6 @@
 ---
 name: Oncall Guard
-weight: 5
+weight: 3
 tools: [AWS, Amazon Bedrock AgentCore, Lambda, IAM, Python, MCP]
 description: Read-only on-call investigation agent with tool-level guardrails and human approval before a rollback can be proposed for execution.
 repo: https://github.com/sunkaradp/oncall-guard
