@@ -41,10 +41,11 @@ resume.pdf                  Downloadable résumé
 
 ## Local preview
 
-The site uses Jekyll, the `jekyll-remote-theme` plugin and `jemoji`. To preview it locally, use a Ruby/Jekyll environment with those plugins installed, then run:
+The site uses Jekyll, the `jekyll-remote-theme` plugin and `jemoji`. With Ruby and RubyGems installed, install the site dependencies and start the local server:
 
 ```bash
-bundle exec jekyll serve
+gem install jekyll jekyll-remote-theme jemoji
+jekyll serve
 ```
 
 Open the local URL printed by Jekyll. The repository currently relies on GitHub Pages/Jekyll and a remote theme rather than a checked-in application build.
