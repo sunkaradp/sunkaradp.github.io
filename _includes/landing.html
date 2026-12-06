@@ -47,7 +47,7 @@
 <div><strong>Observability &amp; operations</strong><span>Prometheus · Grafana · Loki · Alertmanager</span></div>
 </div></div></section>
 <section id="experience"><div class="ph-head"><div class="ph-label">Career path</div><h2>Experience</h2><p>Roles across software, cloud and platform engineering.</p></div>
-<div class="ph-timeline">{% for item in site.data.timeline %}<article class="ph-role"><h3>{{ item.title }}</h3><div class="ph-meta">{{ item.from }} — {{ item.to }}</div><p>{{ item.description }}</p></article>{% endfor %}</div></section>
+<div class="ph-timeline">{% for item in site.data.timeline %}<article class="ph-role"><h3>{{ item.title }}</h3><div class="ph-meta">{{ item.from }} to {{ item.to }}</div><p>{{ item.description }}</p></article>{% endfor %}</div></section>
 <section id="selected-work"><div class="ph-head"><div class="ph-label">Selected work</div><h2>Engineering projects</h2><p>Selected platform, reliability and DevSecOps projects.</p></div>
 {% assign featured_projects = site.projects | sort: "weight" %}
 <div class="ph-projects">
