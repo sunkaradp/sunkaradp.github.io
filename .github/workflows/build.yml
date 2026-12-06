@@ -1,0 +1,24 @@
+name: Build portfolio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  jekyll:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2"
+      - name: Install Jekyll and plugins
+        run: gem install jekyll jekyll-remote-theme jemoji
+      - name: Build site
+        run: jekyll build --trace
