@@ -1,8 +1,6 @@
----
-image: /assets/images/projects/ev-charging.webp
 image: /assets/images/projects/ev-charging.webp
 name: EV Charging Analytics
-weight: 7
+weight: 6
 tools: [Kafka, Python, Apache Airflow, Docker, Data Engineering]
 description: Collaborative streaming and batch pipeline for synthetic EV charging-session data, with documented individual contributions.
 repo: https://github.com/sunkaradp/ev-charging-sessions
