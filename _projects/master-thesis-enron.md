@@ -1,8 +1,7 @@
----
 name: Master's Thesis — Project Knowledge Retrieval
-weight: 6
+weight: 7
 tools: [Applied Research, Information Retrieval, Language Models]
-description: Master's research exploring how project-related conversations can be identified and organised into useful project knowledge.
+description: Master's research exploring how project-related information can be identified and organised from large conversation collections.
 demo: https://sunkaradp.github.io/master-thesis-enron-demo/
 preview_label: RESEARCH IN PROGRESS
 preview: "Conversation retrieval|Project knowledge|Research evaluation"
