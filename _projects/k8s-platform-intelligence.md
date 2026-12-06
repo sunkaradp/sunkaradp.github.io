@@ -1,13 +1,13 @@
 image: /assets/images/projects/k8s-platform-intelligence.webp
 name: Kubernetes Platform Intelligence
 weight: 5
-tools: [Kubernetes, Prometheus, Python, Helm, CRD]
+tools: [Kubernetes, Prometheus, Python, Docker, Helm, CRD, RBAC, GitHub Actions]
 description: An observe-only operator experiment that estimates node memory pressure from Prometheus metrics and emits Kubernetes Warning Events.
 repo: https://github.com/sunkaradp/k8s-platform-intelligence
 demo: https://sunkaradp.github.io/k8s-platform-intelligence-demo/
 preview_label: NODE HEALTH SIGNAL
 preview: "Prometheus metrics|Trend estimate|Kubernetes Event"
-preview_note: "Observe-only · Minikube tested"
+preview_note: "Docker · Helm · CRD · RBAC · Prometheus · Minikube"
 ---
 An operator experiment that uses Prometheus memory metrics and a simple trend estimate to identify possible node memory pressure, then emits a Kubernetes Warning Event for investigation.
 
