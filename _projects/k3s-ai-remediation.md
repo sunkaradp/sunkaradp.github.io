@@ -1,7 +1,7 @@
 ---
 image: /assets/images/projects/k3s-ai-remediation.webp
 name: Kubernetes AI Remediation
-weight: 3
+weight: 4
 tools: [Python, FastAPI, Kubernetes, RBAC, Kustomize, Prometheus, Loki]
 description: A constrained remediation service built around allowlisted runbooks, policy gates and safe defaults.
 repo: https://github.com/sunkaradp/k3s-ai-remediation
