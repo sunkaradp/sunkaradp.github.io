@@ -7,7 +7,7 @@ weight: 3
 
 # About Me
 
-Hi, I'm **Durgaprasad Sunkara**.
+Hi, I'm **Durga Prasad Sunkara**.
 
 <center><img src="{{ site.url }}{{ site.baseurl }}/profile.jpg" width="300" alt="Durgaprasad Sunkara"></center>
 
@@ -15,7 +15,7 @@ I'm a DevOps and Platform Engineer based in Hamburg, Germany. I work across Kube
 
 Most recently, at **AIcoo GmbH**, I built and operated the DevOps environment for an LLM-based product. The application included a FastAPI backend, frontend and PostgreSQL, deployed on k3s at Hetzner Cloud. I created 28 Kubernetes manifests, organised development and staging overlays with Kustomize, and built the delivery workflow using GitHub Actions, a self-hosted runner and GHCR. My work also covered secrets management, monitoring and recovery.
 
-Earlier in my career, I worked across **Skillmine** and **Test Yantra**, building more than three years of experience across DevOps, cloud and infrastructure engineering.
+Earlier roles at **Skillmine**, **Test Yantra** and **Tech Mahindra** gave me experience across Kubernetes operations, cloud infrastructure, CI/CD and software engineering.
 
 I'm completing an **MSc in Applied Data Science and Analytics at SRH University, Hamburg**, expected March 2027. My master's thesis explores identifying project-related information in email collections and evaluating automated project knowledge extraction.
 
