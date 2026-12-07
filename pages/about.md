@@ -9,7 +9,7 @@ weight: 3
 
 Hi, I'm **Durga Prasad Sunkara**.
 
-<center><img src="{{ site.url }}{{ site.baseurl }}/profile.jpg" width="300" alt="Durgaprasad Sunkara"></center>
+<center><img src="{{ site.url }}{{ site.baseurl }}/profile.jpg" width="300" alt="Durga Prasad Sunkara"></center>
 
 I'm a DevOps and Platform Engineer based in Hamburg, Germany. I work across Kubernetes, cloud infrastructure, CI/CD, automation and observability. I enjoy building systems that are reliable to operate and straightforward to understand when something goes wrong.
 
