@@ -17,6 +17,7 @@ weight: 1
           <div class="card-body d-flex flex-column">
             <h4 class="card-title">{{ project.name }}</h4>
             <p class="card-text text-muted">{{ project.description }}</p>
+            {% if project.preview_note %}<p class="small text-muted">{{ project.preview_note }}</p>{% endif %}
             {% if project.tools %}
               <p class="small mb-3">{{ project.tools | join: " · " }}</p>
             {% endif %}
