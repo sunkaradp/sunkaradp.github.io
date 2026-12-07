@@ -1,7 +1,7 @@
 ---
 image: /assets/images/projects/k8s-platform-intelligence.webp
 name: Kubernetes Platform Intelligence
-weight: 5
+weight: 3
 tools: [Kubernetes, Prometheus, Python, Docker, Helm, CRD, RBAC, GitHub Actions]
 description: An observe-only operator experiment that estimates node memory pressure from Prometheus metrics and emits Kubernetes Warning Events.
 repo: https://github.com/sunkaradp/k8s-platform-intelligence
