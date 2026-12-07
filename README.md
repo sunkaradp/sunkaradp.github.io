@@ -1,4 +1,4 @@
-# Durgaprasad Sunkara — Portfolio
+# Durga Prasad Sunkara — Portfolio
 
 Personal portfolio for my DevOps, Platform Engineering and SRE work.
 
