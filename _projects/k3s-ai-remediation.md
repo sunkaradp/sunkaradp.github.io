@@ -2,13 +2,13 @@
 image: /assets/images/projects/k3s-ai-remediation.webp
 name: Kubernetes AI Remediation
 weight: 4
-tools: [Python, FastAPI, Kubernetes, RBAC, Kustomize, Prometheus, Loki]
+tools: [Python, FastAPI, Docker, GHCR, Kubernetes, RBAC, Kustomize, Terraform, GitHub Actions, Trivy, Prometheus, Loki]
 description: A constrained remediation service built around allowlisted runbooks, policy gates and safe defaults.
 repo: https://github.com/sunkaradp/k3s-ai-remediation
 demo: https://sunkaradp.github.io/k3s-ai-remediation-demo/
 preview_label: POLICY-GATED REMEDIATION
 preview: "Alert context|Policy gate|Allowlisted runbook"
-preview_note: "OBSERVE by default · dry-run enabled"
+preview_note: "Docker · GHCR · Terraform · Kustomize · Trivy · Prometheus"
 ---
 A remediation service designed around a clear security boundary: the model can select from predefined runbooks, but cannot invent arbitrary commands to execute in a cluster.
 
