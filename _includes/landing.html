@@ -30,13 +30,13 @@
 <main class="ph-home">
 <section class="ph-hero" id="home">
 <div class="ph-label">DevOps · Platform Engineering · SRE / Hamburg, Germany</div>
-<h1>Durga Prasad Sunkara</h1><h2>DevOps &amp; Platform Engineer</h2>
+<h1>Durgaprasad Sunkara</h1><h2>DevOps &amp; Platform Engineer</h2>
 <p class="ph-intro">I build and operate cloud-native platforms, automate delivery workflows and improve infrastructure reliability. My work spans Kubernetes, cloud services, CI/CD, observability and Python-based automation.</p>
 <div class="ph-contact"><span>Hamburg, Germany</span><a href="mailto:durgaprasadsunkara55@gmail.com">Email</a><a href="https://www.linkedin.com/in/dpcloud/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/sunkaradp" target="_blank" rel="noopener">GitHub</a></div>
 <div class="ph-actions"><a class="primary" href="{{ '/resume.pdf' | relative_url }}">Download résumé ↗</a><a href="{{ '/projects/' | relative_url }}">Explore projects ↓</a></div>
 </section>
 <section id="about"><div class="ph-head"><div class="ph-label">A little about me</div><h2>Engineering with an operational mindset.</h2><p>Building systems that are understandable, repeatable and reliable.</p></div>
-<div class="ph-about"><div class="ph-panel ph-about-photo"><img src="{{ '/profile.jpg' | relative_url }}" alt="Portrait of Durga Prasad Sunkara" loading="lazy"><div>
+<div class="ph-about"><div class="ph-panel ph-about-photo"><img src="{{ '/profile.jpg' | relative_url }}" alt="Portrait of Durgaprasad Sunkara" loading="lazy"><div>
 <p>I’m a DevOps and Platform Engineer with hands-on experience across cloud and infrastructure engineering. At AIcoo GmbH in Hamburg, I built the DevOps environment for an LLM-based product with a FastAPI backend, frontend and PostgreSQL, running on k3s at Hetzner Cloud.</p>
 <p>My work included Kubernetes configuration with Kustomize, development and staging environments, GitHub Actions CI/CD with a self-hosted runner, GHCR image delivery, secrets management, monitoring and recovery planning.</p>
 <p>Previously, I worked at Skillmine, Test Yantra and Tech Mahindra. I’m completing an MSc in Applied Data Science and Analytics at SRH University Hamburg, with my thesis research underway.</p></div></div>
@@ -47,7 +47,7 @@
 <div><strong>Observability &amp; operations</strong><span>Prometheus · Grafana · Loki · Alertmanager</span></div>
 </div></div></section>
 <section id="experience"><div class="ph-head"><div class="ph-label">Career path</div><h2>Experience</h2><p>Roles across software, cloud and platform engineering.</p></div>
-<div class="ph-timeline">{% for item in site.data.timeline %}<article class="ph-role"><h3>{{ item.title }}</h3><div class="ph-meta">{{ item.from }} to {{ item.to }}</div><p>{{ item.description }}</p></article>{% endfor %}</div></section>
+<div class="ph-timeline">{% for item in site.data.timeline %}<article class="ph-role"><h3>{{ item.title }}</h3><div class="ph-meta">{{ item.from }} to {{ item.to }}</div>{% if item.description %}<p>{{ item.description }}</p>{% endif %}</article>{% endfor %}</div></section>
 <section id="selected-work"><div class="ph-head"><div class="ph-label">Selected work</div><h2>Engineering projects</h2><p>Selected platform, reliability and DevSecOps projects.</p></div>
 {% assign featured_projects = site.projects | sort: "weight" %}
 <div class="ph-projects">
@@ -58,8 +58,7 @@
 {% if project.preview_label %}<div class="tag">{{ project.preview_label }}</div>{% endif %}
 <h3>{{ project.name }}</h3>
 <p>{{ project.description }}</p>
-{% if project.preview_note %}<div class="ph-tech">{{ project.preview_note }}</div>{% endif %}
-{% if project.tools %}<div class="ph-tech">{{ project.tools | join: " · " }}</div>{% endif %}
+{% if project.preview_note %}<div class="ph-tech">{{ project.preview_note }}</div>{% elsif project.tools %}<div class="ph-tech">{{ project.tools | join: " · " }}</div>{% endif %}
 <div class="ph-links"><a href="{{ project.url | relative_url }}">Case study ↗</a>{% if project.repo %}<a href="{{ project.repo }}" target="_blank" rel="noopener">Source ↗</a>{% endif %}{% if project.demo %}<a href="{{ project.demo }}" target="_blank" rel="noopener">Demo ↗</a>{% endif %}</div>
 </div></article>
 {% endfor %}
@@ -76,7 +75,7 @@
 </div></section>
 <section id="education"><div class="ph-head"><div class="ph-label">Education</div><h2>Learning &amp; research</h2></div><div class="ph-education">
 <div class="ph-edu"><strong>MSc — Applied Data Science and Analytics</strong><span>SRH University, Hamburg, Germany · Expected March 2027</span></div>
-<div class="ph-edu"><strong>Master’s thesis — Project Knowledge Retrieval</strong><span>Research in progress · Public overview only</span></div>
+<div class="ph-edu"><strong>Master’s thesis — Project Knowledge Retrieval</strong><span>In progress at AIcoo GmbH · LLM-based extraction of project emails from 500,000+ Enron emails, comparing three retrieval methods</span></div>
 </div></section>
 <div class="ph-end"><div class="ph-label">Have an opportunity or engineering problem?</div><h2>Let's connect.</h2><p>Hamburg-based · Open to DevOps, Platform Engineering, Cloud and SRE opportunities.</p><div class="ph-actions"><a class="primary" href="mailto:durgaprasadsunkara55@gmail.com">Contact me ↗</a><a href="https://www.linkedin.com/in/dpcloud/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
 </main>
