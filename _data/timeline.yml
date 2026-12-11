@@ -1,24 +1,28 @@
 - title: Master's Thesis Research at AIcoo GmbH and SRH University
   from: October 2026
   to: Present
-  description: Researching methods for organising project-related information from large conversation collections and evaluating automated project knowledge extraction.
+  description: LLM-based extraction of project emails from the Enron corpus (500,000+ emails), comparing vector clustering, communication hierarchy and keyword search. Pipeline built in Python and Docker.
 
 - title: MLOps / DevOps Intern at AIcoo GmbH
   from: April 2026
   to: September 2026
-  description: Built Kubernetes configuration and CI/CD for a FastAPI, frontend and PostgreSQL platform on k3s at Hetzner Cloud. Created 28 manifests and development/staging overlays.
+  description: Ran the platform for an LLM product on k3s at Hetzner Cloud, with Kustomize overlays for dev and staging and GitHub Actions on a self-hosted runner pushing to GHCR. Recovered a database restore failing with 61 schema-drift errors, fixed crash loops caused by CPU throttling, moved all secrets to Sealed Secrets and added Prometheus, Grafana and Loki monitoring.
+
+- title: Junior Data Scientist (AI Agent Project) at AIcoo GmbH
+  from: November 2025
+  to: March 2026
+  description: Built an agentic RAG workflow that flags hidden delays and blockers in project emails and tickets, with a Python embedding pipeline on PostgreSQL and pgvector. Containerised the 3-service app with 28 Kubernetes manifests.
 
 - title: DevOps Engineer at Skillmine Technology Consulting
   from: April 2023
   to: August 2024
-  description: Worked across cloud migration, CI/CD, Kubernetes deployments and Prometheus/Grafana monitoring.
+  description: Modernised GitLab CI/CD and cut deployment time by 30%. Migrated apps and data from DigitalOcean to CloudJiffy with verified zero data loss, and ran Kubernetes workloads with Prometheus, Grafana and Loki monitoring.
 
 - title: Junior DevOps Engineer at Test Yantra
   from: November 2021
   to: February 2023
-  description: Worked with AWS infrastructure, Terraform, Ansible, CI/CD and Kubernetes operations.
+  description: Provisioned 15 AWS EC2 servers with Terraform and configured them with Ansible, cutting setup time from 2 days to 2 hours. Maintained CI/CD pipelines and Kubernetes workloads and tracked AWS costs.
 
 - title: Software Associate at Tech Mahindra
   from: March 2020
   to: September 2021
-  description: Earlier software engineering experience.
