@@ -19,7 +19,7 @@
 .ph-role{position:relative;padding:0 0 27px}.ph-role:before{content:"";position:absolute;left:-35px;top:4px;width:12px;height:12px;border-radius:50%;background:#637b8e;border:3px solid var(--bs-body-bg,#fff);box-shadow:0 0 0 1px #637b8e}
 .ph-role h3{font-size:16px;font-weight:700;margin:0 0 4px}.ph-meta{font-size:12px;color:#718096;margin-bottom:8px}.ph-role p{font-size:13px;line-height:1.7;color:var(--bs-secondary-color,#66717c);margin:0}
 .ph-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.ph-project{display:flex;flex-direction:column;min-height:220px;padding:0;overflow:hidden}.ph-project-body{display:flex;flex-direction:column;flex:1;padding:21px}.ph-project-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid rgba(120,130,140,.25)}.ph-project .tag{font:600 10px ui-monospace,monospace;letter-spacing:.1em;color:#718096;text-transform:uppercase}
+.ph-project{display:flex;flex-direction:column;min-height:220px;padding:0;overflow:hidden}.ph-project-body{display:flex;flex-direction:column;flex:1;padding:21px}.ph-project-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid rgba(120,130,140,.25)}.ph-project-video{object-fit:contain;background:#0d1410}.ph-project .tag{font:600 10px ui-monospace,monospace;letter-spacing:.1em;color:#718096;text-transform:uppercase}
 .ph-project h3{font-size:18px;font-weight:720;margin:13px 0 8px}.ph-project p{font-size:13px;line-height:1.65;color:var(--bs-secondary-color,#66717c);margin:0 0 12px}
 .ph-tech{font-size:11px;color:#718096;margin-bottom:16px}.ph-links{display:flex;gap:16px;margin-top:auto}.ph-links a{font-size:12px;font-weight:650;text-decoration:none}
 .ph-skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.ph-skill{padding:18px}.ph-skill h3{font-size:14px;font-weight:700;margin:0 0 9px}.ph-skill p{font-size:12px;line-height:1.7;color:var(--bs-secondary-color,#66717c);margin:0}
@@ -53,7 +53,7 @@
 <div class="ph-projects">
 {% for project in featured_projects limit:4 %}
 <article class="ph-project">
-{% if project.image %}<img class="ph-project-image" src="{{ project.image | relative_url }}" alt="{{ project.name }}" loading="lazy">{% endif %}
+{% if project.video %}<video class="ph-project-image ph-project-video" src="{{ project.video | relative_url }}" poster="{{ project.video_poster | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ project.name }} demo video"></video>{% elsif project.image %}<img class="ph-project-image" src="{{ project.image | relative_url }}" alt="{{ project.name }}" loading="lazy">{% endif %}
 <div class="ph-project-body">
 {% if project.preview_label %}<div class="tag">{{ project.preview_label }}</div>{% endif %}
 <h3>{{ project.name }}</h3>
